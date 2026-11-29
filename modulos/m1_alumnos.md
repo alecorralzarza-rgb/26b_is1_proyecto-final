@@ -1,6 +1,6 @@
 # Proyecto Final: Sistema Integral de Control Escolar
 
-## Módulo 1: Alumnos 
+> Módulo 1: Alumnos 
 
 ## Tabla de Contenido
 
