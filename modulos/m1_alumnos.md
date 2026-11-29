@@ -1,6 +1,6 @@
 # Proyecto Final: Sistema Integral de Control Escolar
 
-## Módulo 1: Alumnos (Equipo 1)
+## Módulo 1: Alumnos 
 
 ## Tabla de Contenido
 
@@ -30,13 +30,9 @@
 9. IX. Glosario, Abreviaturas y Nomenclaturas
 10. X. Referencias Bibliográficas
 
----
-
 ## I. Introducción y Resumen del Módulo
 
 El **Módulo de Alumnos** reúne las vistas y operaciones del Sistema Integral de Control Escolar (SIGE) destinadas al estudiante para consultar su información académica, actualizar sus datos generales, dar seguimiento a su proceso de reinscripción y descargar su constancia de estudios en PDF, reutilizando los servicios y entidades comunes del sistema.
-
----
 
 ## II. Contexto del Módulo
 
@@ -52,8 +48,6 @@ El **Módulo de Alumnos** reúne las vistas y operaciones del Sistema Integral d
 - **Autoservicio estudiantil:** Acceso continuo y remoto del alumno a sus consultas, actualizaciones permitidas y descargas.
 - **Reutilización de componentes institucionales:** Consumo de servicios compartidos del SIGE (como gestión de sesión/identidad, generación de PDF y datos académicos) evitando duplicidad entre módulos.
 - **Seguimiento claro de trámites:** Consulta directa del estado de reinscripción sin depender de gestiones presenciales innecesarias.
-
----
 
 ## III. Objetivos y Alcance
 
@@ -82,8 +76,6 @@ Proporcionar al alumno las funcionalidades del SIGE para gestionar su perfil per
 - **Administración de asignaturas, grupos, horarios o calificaciones:** Corresponde a los módulos académicos/administrativos responsables de esos registros.
 - **Generación documental y pagos:** La compilación de documentos PDF y los procesos de pago se delegan a los servicios o módulos correspondientes del SIGE.
 
----
-
 ## IV. Requerimientos del Módulo
 
 ### 4.1. Requerimientos Funcionales (RF)
@@ -109,17 +101,10 @@ Proporcionar al alumno las funcionalidades del SIGE para gestionar su perfil per
 - **RNF-05 (Disponibilidad):** El módulo debe mantenerse disponible al menos el 99% del tiempo en periodos de alta demanda como reinscripciones.
 - **RNF-06 (Responsividad):** La interfaz debe adaptarse a pantallas de escritorio, tableta y teléfono móvil.
 
----
-
 ## V. Actores del Módulo
-
-| Actor | Tipo | Definición |
-| :--- | :--- | :--- |
-| **Alumno** | Primario | Estudiante registrado en la institución con matrícula asignada y vínculo académico dentro del SIGE. |
-| **Servicio de Documentos PDF** | Secundario (Sistema) | Servicio del sistema que genera el archivo PDF de la constancia de estudios con los datos y folio correspondientes. |
-| **Repositorio de Datos del SIGE** | Secundario (Sistema) | Almacén de datos compartido del sistema donde se consultan y actualizan los registros asociados al alumno. |
-
----
+| Actor | Descripción y funciones |
+|---|---|
+| Alumno | Usuario del sistema que puede iniciar sesión, gestionar sus datos personales, consultar información académica, realizar trámites de reinscripción y descargar constancias de estudios. |
 
 ## VI. Modelado del Sistema (Diagramas UML)
 
@@ -168,7 +153,7 @@ Los archivos fuente PlantUML se almacenan en `uml/` y se referencian junto a cad
 - Fuente UML: `uml/horario.uml`
 
 #### UC8: Consultar materias inscritas
-![Diagrama de Secuencia](resources/imgs/UC8_Consultar_Materias_Inscritas_Alumnos.png)
+![Diagrama de Secuencia](resources/imgs/UC8_Consultar_Materias_Incritas_Alumnos.png)
 - Fuente UML: `uml/materias.uml`
 
 #### UC9: Descargar constancia de estudios
@@ -180,7 +165,7 @@ Los archivos fuente PlantUML se almacenan en `uml/` y se referencian junto a cad
 - Fuente UML: `uml/contraseña.uml`
 
 #### UC11: Consultar estado de reinscripción
-![Diagrama de Secuencia](resources/imgs/UC11_Cambiar_Estado_de_Reinscripcion_Alumnos.png)
+![Diagrama de Secuencia](resources/imgs/UC11_Cambiar_Estado_de_Reincripcion_Alumnos.png)
 - Fuente UML: `uml/estado.uml`
 
 ### 6.6. Diagramas de Actividades
@@ -194,11 +179,11 @@ Los archivos fuente PlantUML se almacenan en `uml/` y se referencian junto a cad
 - Fuente UML: `uml/UC02.uml`
 
 #### UC3: Iniciar reinscripción
-![Diagrama de Actividades](resources/imgs/UC03_DA_Iniciar_Reinscripcion_Alumnos.png)
+![Diagrama de Actividades](resources/imgs/UC03_DA_Iniciar_Reincripcion_Alumnos.png)
 - Fuente UML: `uml/UC03.uml`
 
 #### UC4: Consultar datos personales
-![Diagrama de Actividades](resources/imgs/UC04_DA_Iniciar_Reinscripcion_Alumnos.png)
+![Diagrama de Actividades](resources/imgs/UC04_DA_Iniciar_Reincripcion_Alumnos.png)
 - Fuente UML: `uml/UC04.uml`
 
 #### UC5: Consultar calificaciones
@@ -239,16 +224,12 @@ Los archivos fuente PlantUML se almacenan en `uml/` y se referencian junto a cad
 ![Diagrama de Estados](resources/imgs/Segundo_Diagrama_de_Estados_Modulo_Alumnos.png)
 - Fuente UML: `uml/segundodiagrama.uml`
 
----
-
 ## VII. Interfaz de Usuario (Wireframes / Mockups)
 
 1. **Acceso / Sesión:** Formulario de ingreso y opción de cambio de contraseña.
 2. **Panel principal:** Acceso a perfil, consultas académicas, reinscripción y constancias, junto con un resumen del estado del alumno.
 3. **Consultas académicas:** Vistas para horario, calificaciones, historial académico y materias inscritas.
 4. **Reinscripción y constancia:** Acciones para iniciar o consultar el estado de reinscripción y descargar la constancia en PDF.
-
----
 
 ## VIII. Autorización y Permisos del Módulo
 
@@ -262,7 +243,6 @@ El acceso a las operaciones del módulo se valida sobre la identidad y pertenenc
 | **Iniciar / Consultar estado de reinscripción** | Permitido / Solo lectura | Trámite propio |
 | **Descargar constancia de estudios (PDF)** | Permitido | Constancia propia |
 
----
 
 ## IX. Glosario, Abreviaturas y Nomenclaturas
 
@@ -294,161 +274,3 @@ El acceso a las operaciones del módulo se valida sobre la identidad y pertenenc
 - Sommerville, I. (2011). *Ingeniería de Software* (9.ª ed.). Pearson Educación.
 - Object Management Group (OMG). (2017). *OMG Unified Modeling Language (OMG UML), Version 2.5.1*. https://www.omg.org/spec/UML/
 - PlantUML Documentation. (2025). *PlantUML Language Reference Guide*. https://plantuml.com/
-=======
-# Módulo Alumnos
-
-> Equipo 1: Alumnos
-
-# Resumen
-
-El Módulo de Alumnos comprende la interfaz y lógica del sistema orientada al uso directo por parte del estudiante.
-
-Centraliza las herramientas académicas y administrativas que permiten al alumno consultar su rendimiento escolar, gestionar su información personal, realizar trámites de inscripción y reinscripción, y solicitar documentos oficiales sin acudir presencialmente a las oficinas administrativas.
-
-# Objetivo y Alcance
-
-## Objetivo general
-
-Proporcionar a los alumnos un acceso unificado, intuitivo y seguro para gestionar su perfil, consultar su información académica y realizar trámites administrativos institucionales.
-
-## Objetivos específicos
-
-- Permitir la autenticación y actualización de datos personales y de contacto.
-- Facilitar la consulta de calificaciones, horarios, materias inscritas e historial académico.
-- Generar y permitir la descarga de documentos oficiales, como la constancia de estudios.
-- Agilizar los procesos de reinscripción.
-
-## Alcance
-
-**Dentro del alcance:**
-
-- Inicio de sesión y gestión del perfil (contraseña, datos personales, domicilio y contacto).
-- Consultas académicas (calificaciones, historial, horario y materias inscritas).
-- Trámites de reinscripción y consulta de su estado.
-- Descarga de constancias de estudios en PDF.
-
-**Fuera del alcance:**
-
-- Captura de calificaciones (correspondiente al Módulo de Profesores).
-
-# Requerimientos funcionales
-
-- **RF-07 (Consultar horario):** El alumno podrá visualizar sus clases por día y hora del ciclo vigente.
-- **RF-08 (Consultar materias inscritas):** El alumno podrá consultar las materias de su carga académica actual.
-- **RF-09 (Descargar constancia):** El sistema generará una constancia oficial de estudios en PDF para su descarga.
-- **RF-10 (Cambiar contraseña):** El alumno podrá cambiar su contraseña validando primero la actual.
-- **RF-11 (Consultar reinscripción):** El alumno podrá consultar el estado de su reinscripción: en proceso, aprobado, rechazado o con observaciones.
-
-# Actores
-
-| Actor | Descripción y funciones |
-|---|---|
-| Alumno | Usuario del sistema que puede iniciar sesión, gestionar sus datos personales, consultar información académica, realizar trámites de reinscripción y descargar constancias de estudios. |
-
-# Diagrama de casos de uso
-
-**Código fuente UML:**
-
-```@startuml
-left to right direction
-
-actor "Alumno" as A
-
-rectangle "Módulo de Alumnos" {
-    usecase "Iniciar sesión" as UC1
-    usecase "Editar datos generales" as UC2
-    usecase "Iniciar reinscripción" as UC3
-    usecase "Consultar datos personales" as UC4
-    usecase "Consultar calificaciones" as UC5
-    usecase "Consultar historial académico" as UC6
-    usecase "Consultar horario" as UC7
-    usecase "Consultar materias inscritas" as UC8
-    usecase "Descargar constancia de estudios" as UC9
-    usecase "Cambiar contraseña" as UC10
-    usecase "Consultar estado de reinscripción" as UC11
-}
-
-A --> UC1
-A --> UC2
-A --> UC3
-A --> UC4
-A --> UC5
-A --> UC6
-A --> UC7
-A --> UC8
-A --> UC9
-A --> UC10
-A --> UC11
-
-@enduml
-
-```
-
-**Imagen del diagrama:**
-
-[Diagrama de casos de uso - Módulo Alumnos](resources/imgs/m1_alumnos_casos_de_uso.png)
-
-# Diagrama de componentes
-
-**Nota:** Generar un diagrama de componentes por cada caso de uso.
-
-**Código fuente UML:**
-
-<!-- Agregar aqui el enlace al archivo del codigo fuente UML -->
-
-**Imagen de los diagramas:**
-
-<!-- Agregar aqui las imagenes de los diagramas de componentes -->
-
-# Diagrama de secuencia
-
-**Nota:** Generar un diagrama de secuencia por cada caso de uso.
-
-**Código fuente UML:**
-
-<!-- Agregar aqui el enlace al archivo del codigo fuente UML -->
-
-**Imagen de los diagramas:**
-
-<!-- Agregar aqui las imagenes de los diagramas de secuencia -->
-
-# Diagrama de estados
-
-
-
-**Código fuente UML:**
-
-<!-- Agregar aqui el enlace al archivo del codigo fuente UML -->
-
-**Imagen del diagrama:**
-
-<!-- Agregar aquí la imagen del diagrama de estados. -->
-
-# Diagrama de clases
-
-**Código fuente UML:**
-
-<!-- Agregar aquí el enlace al archivo del código fuente UML. -->
-
-**Imagen del diagrama:**
-
-<!-- Agregar aquí la imagen del diagrama de clases. -->
-
-# Glosario y Abreviaturas
-
-- **RF:** Requerimiento Funcional.
-- **RNF:** Requerimiento No Funcional.
-- **UC:** Caso de Uso.
-- **UI:** Interfaz de Usuario.
-- **PDF:** Formato de Documento Portable.
-
-# Requerimientos No Funcionales
-
-- **RNF-01 (Autenticación):** El sistema debe requerir credenciales válidas para acceder al módulo.
-- **RNF-02 (Cifrado de contraseñas):** Las contraseñas almacenadas deben protegerse mediante algoritmos de cifrado seguros.
-- **RNF-03 (Sesiones expiradas):** La sesión del alumno se cerrará automáticamente después de 15 minutos de inactividad.
-- **RNF-04 (Tiempo de respuesta):** Las consultas deben responder en menos de 5 segundos en condiciones normales.
-- **RNF-05 (Generación de PDF):** La descarga de constancias no debe tardar más de 3 segundos.
-- **RNF-06 (Disponibilidad):** El módulo debe mantener una disponibilidad mínima del 99% durante los periodos críticos de reinscripción.
-- **RNF-07 (Diseño responsivo):** La interfaz debe adaptarse a celulares, tabletas y computadoras.
-- **RNF-08 (Accesibilidad):** Los elementos visuales deben tener contraste adecuado y una navegación clara.
